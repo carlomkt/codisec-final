@@ -17,8 +17,7 @@ jobs:
       should_deploy_hosting: ${{ vars.ENABLE_FIREBASE_HOSTING != '' }}
     steps:
       - name: Notify deployment start
-        run: |
-                  run: echo "Skipping start notification."
+        run: echo "Skipping start notification."
 
   build_website:
     needs: setup
@@ -84,9 +83,8 @@ jobs:
       
       - name: Notify deployment success
         if: success()
-        run: |
-                  run: echo "Skipping success notification."
+        run: echo "Skipping success notification."
       
       - name: Notify deployment failure
         if: failure()
-                run: echo "Skipping failure notification."
+        run: echo "Skipping failure notification."
